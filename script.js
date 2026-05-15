@@ -16,13 +16,13 @@ const products = [
   { img: "assets/product-mug.png", label: "Canecas", tag: "Personalizadas" },
   { img: "assets/product-tshirt.png", label: "Camisetas", tag: "Sublimação" },
   { img: "assets/product-glass.png", label: "Taças", tag: "Eventos" },
-  { img: "assets/product-agenda.png", label: "Agendas", tag: "Presente" },
-  { img: "assets/product-keychain.png", label: "Chaveiros", tag: "Acrílico" },
-  { img: "assets/product-tote.png", label: "Sacolas", tag: "Craft" },
+  { img: "assets/product-agenda.png", label: "Agendas", tag: "Moleskine" },
+  { img: "assets/product-keychain.png", label: "Chaveiros", tag: "MDF e Acrílico" },
+  { img: "assets/product-tote.png", label: "Sacolas", tag: "Kraft" },
   { img: "assets/product-tile.png", label: "Azulejos", tag: "Decoração" },
-  { img: "assets/product-copo.png", label: "Copos", tag: "Long drink" },
-  { img: "assets/product-pano.png", label: "Pano de prato", tag: "Bordado" },
-  { img: "assets/product-caneta.png", label: "Canetas", tag: "Gravadas" },
+  { img: "assets/product-copo.png", label: "Caneca Jateada", tag: "Degrade" },
+  { img: "assets/product-pano.png", label: "Pano de prato", tag: "Sublimado" },
+  { img: "assets/product-caneta.png", label: "Canetas", tag: "Transfer" },
 ];
 const track = document.getElementById("carousel-track");
 track.innerHTML = [...products, ...products].map(p => `
